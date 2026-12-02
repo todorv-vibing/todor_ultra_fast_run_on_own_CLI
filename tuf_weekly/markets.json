@@ -1,0 +1,84 @@
+{
+  "_note": "TUF weekly digest markets. Clay table IDs are NOT repeated here: they come from harmonic_clay_ingest/markets.json (home table + diaspora table of every ingest code listed under clay_codes). Recipients are NOT stored here (public repo): the scheduled-task prompt writes them to ~/TUF/config/recipients.json. Scout list URNs that are null must be filled in by Todor (the run reports them as missing and falls back to the browser).",
+  "mode": "test",
+  "harmonic_budget": 12,
+  "hot_cap": 9,
+  "hot_bar": 5.5,
+  "hot_min_cards": 3,
+  "hot_promote_floor": 5.0,
+  "future_cap": 6,
+  "also_floor": 4.5,
+  "also_cap_default": 14,
+  "guaranteed_scout_composite": 4.5,
+  "also_max_words": 22,
+  "markets": {
+    "RO": {
+      "name": "Romania + Moldova",
+      "clay_codes": [
+        "RO"
+      ],
+      "scout_list_name": "Romanian Founders Pipeline",
+      "scout_list_urn": "urn:harmonic:list:f6b130ed-9762-4628-86d4-8d59df664489",
+      "also_cap": 11
+    },
+    "GR": {
+      "name": "Greece",
+      "clay_codes": [
+        "GR"
+      ],
+      "scout_list_name": "Greece Founders Pipeline",
+      "scout_list_urn": "urn:harmonic:list:762c80d4-e378-4c87-9dc8-1bf73b9b594c"
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "clay_codes": [
+        "BG"
+      ],
+      "scout_list_name": "Bulgarian Founders Pipeline",
+      "scout_list_urn": "urn:harmonic:list:54d35450-8fef-4378-abc2-cb693e5ff610"
+    },
+    "HR": {
+      "name": "Croatia + Slovenia",
+      "clay_codes": [
+        "HR",
+        "SI"
+      ],
+      "scout_list_name": "Croatia & Slovenia Scout",
+      "scout_list_urn": null
+    },
+    "HU": {
+      "name": "Hungary",
+      "clay_codes": [
+        "HU"
+      ],
+      "scout_list_name": "Hungary Scout",
+      "scout_list_urn": null
+    },
+    "WB": {
+      "name": "Small Western Balkans",
+      "clay_codes": [
+        "WB"
+      ],
+      "scout_list_name": "Western Balkans Scout",
+      "scout_list_urn": "urn:harmonic:list:751abee9-574f-4be4-95e8-b8f4b2b38c00"
+    },
+    "RS": {
+      "name": "Serbia",
+      "clay_codes": [
+        "RS"
+      ],
+      "scout_list_name": "Serbia Scout",
+      "scout_list_urn": "urn:harmonic:list:d2ab8237-b985-49d4-bfad-5f0964a5671d"
+    }
+  },
+  "send_order": [
+    "BG",
+    "RO",
+    "GR",
+    "HR",
+    "HU",
+    "WB",
+    "RS"
+  ],
+  "bootstrap_last_send": "2026-11-30"
+}
